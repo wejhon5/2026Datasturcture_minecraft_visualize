@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10191f"><title>Voxel Atlas · A* 탐색 뷰어</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%2363efd0' d='M16 1 30 9v15l-14 8L2 24V9z'/%3E%3C/svg%3E"><link rel="stylesheet" href="style.css">
+</head><body>
+<header><div class="brand"><i class="logomark" aria-hidden="true"></i><strong>Voxel Atlas</strong></div><span class="head-divider"></span><span class="subtitle">A* 탐색 뷰어</span><div class="header-actions"><button id="about" class="quiet"><i data-icon="info"></i><span>월드 정보</span></button><button id="share"><i data-icon="link"></i><span>장면 링크 복사</span></button></div></header>
+<main>
+<aside id="panel"><div class="panel-top"><span class="smallcaps">EXPLORER</span><h1>탐색 설정</h1></div>
+<section><h2><i data-icon="route"></i>탐색 패턴</h2>
+<label for="pattern">기준 패턴 <b>A</b></label><select id="pattern" disabled><option>불러오는 중…</option></select>
+<div class="switchrow"><label for="compare">패턴 비교</label><input type="checkbox" role="switch" id="compare"></div>
+<div id="secondary" hidden><label for="patternB">비교 패턴 <b>B</b></label><select id="patternB"></select></div>
+<div class="measurement"><div><span>실측 시간</span><strong id="elapsed">—</strong></div><dl><div><dt>방문 노드</dt><dd id="visited">—</dd></div><div><dt>최종 경로 비용</dt><dd id="cost">—</dd></div><div><dt>경로 노드</dt><dd id="pathcount">—</dd></div></dl></div>
+</section>
+<section><h2><i data-icon="layers"></i>표시 레이어</h2>
+<div class="switchrow"><label for="overlay">A* 탐색 레이어</label><input type="checkbox" role="switch" id="overlay" checked></div>
+<div class="range-label"><label for="opacity">지형 불투명도</label><output id="opacityValue">100%</output></div><input id="opacity" type="range" min="0" max="100" value="100">
+<div class="range-label"><label for="detail">LOD 세밀도</label><output id="detailValue">6 px</output></div><input id="detail" type="range" min="2" max="12" value="8">
+</section>
+<section class="stats"><h2><i data-icon="activity"></i>렌더링 통계</h2><dl><div><dt>프레임 속도</dt><dd id="fps">—</dd></div><div><dt>활성 인스턴스</dt><dd id="instances">—</dd></div></dl><div id="lodBars" aria-label="LOD별 지형 인스턴스"></div><small id="lodText">LOD 분포 계산 중</small></section>
+</aside>
+<div class="viewer">
+<div class="scene" id="scene"><canvas id="viewport" tabindex="0" aria-label="3D 마인크래프트 월드. 드래그하여 회전하고 휠로 확대합니다."></canvas>
+<span class="pin" id="startPin" hidden>출발</span><span class="pin goal" id="goalPin" hidden>도착</span>
+<div class="scene-heading"><span class="smallcaps"><i class="live-dot"></i> WORLD VIEW</span><h2 id="sceneName">오버월드</h2><span id="worldMeta">월드 읽는 중</span></div>
+<div class="scene-tools"><button id="mobileSettings" title="탐색 설정" aria-label="탐색 설정"><i data-icon="sliders"></i></button><button id="focus" title="선택 경로에 맞추기" aria-label="선택 경로에 맞추기"><i data-icon="focus"></i></button><button id="home" title="월드 전체 보기" aria-label="월드 전체 보기"><i data-icon="cube"></i></button><button id="help" title="카메라 조작법" aria-label="카메라 조작법"><i data-icon="mouse"></i></button></div>
+<div class="legend" id="legend"><span><i class="key k-open"></i>Open</span><span><i class="key k-closed"></i>Closed</span><span><i class="key k-path"></i>최종 경로</span></div>
+<div class="scene-bottom"><span id="cameraCoord">XYZ —</span><span id="stream" role="status">월드 준비 중</span></div>
+<div id="failure" role="alert" hidden></div></div>
+<div class="timeline"><div class="timeline-title"><span class="smallcaps">TIMELINE</span><span id="stepText">0 / 65,535</span></div>
+<div class="transport"><button id="play" disabled aria-label="재생" title="재생"><i data-icon="play"></i></button><input id="step" type="range" min="0" max="65535" value="65535" aria-label="탐색 타임라인"><select id="speed" aria-label="재생 속도"><option>0.25×</option><option>0.5×</option><option selected>1×</option><option>2×</option><option>5×</option><option>10×</option><option>25×</option><option>50×</option></select></div>
+<div class="timeline-note"><span id="timelinePattern"></span><span id="percent">100%</span></div></div>
+</div></main>
+<dialog id="dialog"><div class="dialog-top"><h2 id="dialogTitle"></h2><button id="dismiss" aria-label="닫기"><i data-icon="close"></i></button></div><div id="dialogBody"></div></dialog><div id="toast" role="status" hidden></div>
+<script src="js/vendor/gl-matrix-min.js"></script><script src="js/boot.js"></script>
+</body></html>

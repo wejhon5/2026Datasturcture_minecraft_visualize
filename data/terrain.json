@@ -1,0 +1,3001 @@
+{
+  "bounds": [
+    0,
+    0,
+    0,
+    1023,
+    383,
+    1023
+  ],
+  "chunkSize": 64,
+  "maxLod": 10,
+  "coarse": [
+    "terrain_coarse.bin.gz",
+    "terrain_coarse_lod23.bin.gz"
+  ],
+  "coarsePreview": [
+    "terrain_coarse.bin.gz"
+  ],
+  "coarsePreviewMinLod": 4,
+  "chunks": {
+    "0,0": [
+      "terrain_chunk_0_0.bin.gz"
+    ],
+    "0,1": [
+      "terrain_chunk_0_1.bin.gz"
+    ],
+    "0,2": [
+      "terrain_chunk_0_2.bin.gz"
+    ],
+    "0,3": [
+      "terrain_chunk_0_3.bin.gz"
+    ],
+    "0,4": [
+      "terrain_chunk_0_4.bin.gz"
+    ],
+    "0,5": [
+      "terrain_chunk_0_5.bin.gz"
+    ],
+    "0,6": [
+      "terrain_chunk_0_6.bin.gz"
+    ],
+    "0,7": [
+      "terrain_chunk_0_7.bin.gz"
+    ],
+    "0,8": [
+      "terrain_chunk_0_8.bin.gz"
+    ],
+    "0,9": [
+      "terrain_chunk_0_9.bin.gz"
+    ],
+    "0,10": [
+      "terrain_chunk_0_10.bin.gz"
+    ],
+    "0,11": [
+      "terrain_chunk_0_11.bin.gz"
+    ],
+    "0,12": [
+      "terrain_chunk_0_12.bin.gz"
+    ],
+    "0,13": [
+      "terrain_chunk_0_13.bin.gz"
+    ],
+    "0,14": [
+      "terrain_chunk_0_14.bin.gz"
+    ],
+    "0,15": [
+      "terrain_chunk_0_15.bin.gz"
+    ],
+    "1,0": [
+      "terrain_chunk_1_0.bin.gz"
+    ],
+    "1,1": [
+      "terrain_chunk_1_1.bin.gz"
+    ],
+    "1,2": [
+      "terrain_chunk_1_2.bin.gz"
+    ],
+    "1,3": [
+      "terrain_chunk_1_3.bin.gz"
+    ],
+    "1,4": [
+      "terrain_chunk_1_4.bin.gz"
+    ],
+    "1,5": [
+      "terrain_chunk_1_5.bin.gz"
+    ],
+    "1,6": [
+      "terrain_chunk_1_6.bin.gz"
+    ],
+    "1,7": [
+      "terrain_chunk_1_7.bin.gz"
+    ],
+    "1,8": [
+      "terrain_chunk_1_8.bin.gz"
+    ],
+    "1,9": [
+      "terrain_chunk_1_9.bin.gz"
+    ],
+    "1,10": [
+      "terrain_chunk_1_10.bin.gz"
+    ],
+    "1,11": [
+      "terrain_chunk_1_11.bin.gz"
+    ],
+    "1,12": [
+      "terrain_chunk_1_12.bin.gz"
+    ],
+    "1,13": [
+      "terrain_chunk_1_13.bin.gz"
+    ],
+    "1,14": [
+      "terrain_chunk_1_14.bin.gz"
+    ],
+    "1,15": [
+      "terrain_chunk_1_15.bin.gz"
+    ],
+    "2,0": [
+      "terrain_chunk_2_0.bin.gz"
+    ],
+    "2,1": [
+      "terrain_chunk_2_1.bin.gz"
+    ],
+    "2,2": [
+      "terrain_chunk_2_2.bin.gz"
+    ],
+    "2,3": [
+      "terrain_chunk_2_3.bin.gz"
+    ],
+    "2,4": [
+      "terrain_chunk_2_4.bin.gz"
+    ],
+    "2,5": [
+      "terrain_chunk_2_5.bin.gz"
+    ],
+    "2,6": [
+      "terrain_chunk_2_6.bin.gz"
+    ],
+    "2,7": [
+      "terrain_chunk_2_7.bin.gz"
+    ],
+    "2,8": [
+      "terrain_chunk_2_8.bin.gz"
+    ],
+    "2,9": [
+      "terrain_chunk_2_9.bin.gz"
+    ],
+    "2,10": [
+      "terrain_chunk_2_10.bin.gz"
+    ],
+    "2,11": [
+      "terrain_chunk_2_11.bin.gz"
+    ],
+    "2,12": [
+      "terrain_chunk_2_12.bin.gz"
+    ],
+    "2,13": [
+      "terrain_chunk_2_13.bin.gz"
+    ],
+    "2,14": [
+      "terrain_chunk_2_14.bin.gz"
+    ],
+    "2,15": [
+      "terrain_chunk_2_15.bin.gz"
+    ],
+    "3,0": [
+      "terrain_chunk_3_0.bin.gz"
+    ],
+    "3,1": [
+      "terrain_chunk_3_1.bin.gz"
+    ],
+    "3,2": [
+      "terrain_chunk_3_2.bin.gz"
+    ],
+    "3,3": [
+      "terrain_chunk_3_3.bin.gz"
+    ],
+    "3,4": [
+      "terrain_chunk_3_4.bin.gz"
+    ],
+    "3,5": [
+      "terrain_chunk_3_5.bin.gz"
+    ],
+    "3,6": [
+      "terrain_chunk_3_6.bin.gz"
+    ],
+    "3,7": [
+      "terrain_chunk_3_7.bin.gz"
+    ],
+    "3,8": [
+      "terrain_chunk_3_8.bin.gz"
+    ],
+    "3,9": [
+      "terrain_chunk_3_9.bin.gz"
+    ],
+    "3,10": [
+      "terrain_chunk_3_10.bin.gz"
+    ],
+    "3,11": [
+      "terrain_chunk_3_11.bin.gz"
+    ],
+    "3,12": [
+      "terrain_chunk_3_12.bin.gz"
+    ],
+    "3,13": [
+      "terrain_chunk_3_13.bin.gz"
+    ],
+    "3,14": [
+      "terrain_chunk_3_14.bin.gz"
+    ],
+    "3,15": [
+      "terrain_chunk_3_15.bin.gz"
+    ],
+    "4,0": [
+      "terrain_chunk_4_0.bin.gz"
+    ],
+    "4,1": [
+      "terrain_chunk_4_1.bin.gz"
+    ],
+    "4,2": [
+      "terrain_chunk_4_2.bin.gz"
+    ],
+    "4,3": [
+      "terrain_chunk_4_3.bin.gz"
+    ],
+    "4,4": [
+      "terrain_chunk_4_4.bin.gz"
+    ],
+    "4,5": [
+      "terrain_chunk_4_5.bin.gz"
+    ],
+    "4,6": [
+      "terrain_chunk_4_6.bin.gz"
+    ],
+    "4,7": [
+      "terrain_chunk_4_7.bin.gz"
+    ],
+    "4,8": [
+      "terrain_chunk_4_8.bin.gz"
+    ],
+    "4,9": [
+      "terrain_chunk_4_9.bin.gz"
+    ],
+    "4,10": [
+      "terrain_chunk_4_10.bin.gz"
+    ],
+    "4,11": [
+      "terrain_chunk_4_11.bin.gz"
+    ],
+    "4,12": [
+      "terrain_chunk_4_12.bin.gz"
+    ],
+    "4,13": [
+      "terrain_chunk_4_13.bin.gz"
+    ],
+    "4,14": [
+      "terrain_chunk_4_14.bin.gz"
+    ],
+    "4,15": [
+      "terrain_chunk_4_15.bin.gz"
+    ],
+    "5,0": [
+      "terrain_chunk_5_0.bin.gz"
+    ],
+    "5,1": [
+      "terrain_chunk_5_1.bin.gz"
+    ],
+    "5,2": [
+      "terrain_chunk_5_2.bin.gz"
+    ],
+    "5,3": [
+      "terrain_chunk_5_3.bin.gz"
+    ],
+    "5,4": [
+      "terrain_chunk_5_4.bin.gz"
+    ],
+    "5,5": [
+      "terrain_chunk_5_5.bin.gz"
+    ],
+    "5,6": [
+      "terrain_chunk_5_6.bin.gz"
+    ],
+    "5,7": [
+      "terrain_chunk_5_7.bin.gz"
+    ],
+    "5,8": [
+      "terrain_chunk_5_8.bin.gz"
+    ],
+    "5,9": [
+      "terrain_chunk_5_9.bin.gz"
+    ],
+    "5,10": [
+      "terrain_chunk_5_10.bin.gz"
+    ],
+    "5,11": [
+      "terrain_chunk_5_11.bin.gz"
+    ],
+    "5,12": [
+      "terrain_chunk_5_12.bin.gz"
+    ],
+    "5,13": [
+      "terrain_chunk_5_13.bin.gz"
+    ],
+    "5,14": [
+      "terrain_chunk_5_14.bin.gz"
+    ],
+    "5,15": [
+      "terrain_chunk_5_15.bin.gz"
+    ],
+    "6,0": [
+      "terrain_chunk_6_0.bin.gz"
+    ],
+    "6,1": [
+      "terrain_chunk_6_1.bin.gz"
+    ],
+    "6,2": [
+      "terrain_chunk_6_2.bin.gz"
+    ],
+    "6,3": [
+      "terrain_chunk_6_3.bin.gz"
+    ],
+    "6,4": [
+      "terrain_chunk_6_4.bin.gz"
+    ],
+    "6,5": [
+      "terrain_chunk_6_5.bin.gz"
+    ],
+    "6,6": [
+      "terrain_chunk_6_6.bin.gz"
+    ],
+    "6,7": [
+      "terrain_chunk_6_7.bin.gz"
+    ],
+    "6,8": [
+      "terrain_chunk_6_8.bin.gz"
+    ],
+    "6,9": [
+      "terrain_chunk_6_9.bin.gz"
+    ],
+    "6,10": [
+      "terrain_chunk_6_10.bin.gz"
+    ],
+    "6,11": [
+      "terrain_chunk_6_11.bin.gz"
+    ],
+    "6,12": [
+      "terrain_chunk_6_12.bin.gz"
+    ],
+    "6,13": [
+      "terrain_chunk_6_13.bin.gz"
+    ],
+    "6,14": [
+      "terrain_chunk_6_14.bin.gz"
+    ],
+    "6,15": [
+      "terrain_chunk_6_15.bin.gz"
+    ],
+    "7,0": [
+      "terrain_chunk_7_0.bin.gz"
+    ],
+    "7,1": [
+      "terrain_chunk_7_1.bin.gz"
+    ],
+    "7,2": [
+      "terrain_chunk_7_2.bin.gz"
+    ],
+    "7,3": [
+      "terrain_chunk_7_3.bin.gz"
+    ],
+    "7,4": [
+      "terrain_chunk_7_4.bin.gz"
+    ],
+    "7,5": [
+      "terrain_chunk_7_5.bin.gz"
+    ],
+    "7,6": [
+      "terrain_chunk_7_6.bin.gz"
+    ],
+    "7,7": [
+      "terrain_chunk_7_7.bin.gz"
+    ],
+    "7,8": [
+      "terrain_chunk_7_8.bin.gz"
+    ],
+    "7,9": [
+      "terrain_chunk_7_9.bin.gz"
+    ],
+    "7,10": [
+      "terrain_chunk_7_10.bin.gz"
+    ],
+    "7,11": [
+      "terrain_chunk_7_11.bin.gz"
+    ],
+    "7,12": [
+      "terrain_chunk_7_12.bin.gz"
+    ],
+    "7,13": [
+      "terrain_chunk_7_13.bin.gz"
+    ],
+    "7,14": [
+      "terrain_chunk_7_14.bin.gz"
+    ],
+    "7,15": [
+      "terrain_chunk_7_15.bin.gz"
+    ],
+    "8,0": [
+      "terrain_chunk_8_0.bin.gz"
+    ],
+    "8,1": [
+      "terrain_chunk_8_1.bin.gz"
+    ],
+    "8,2": [
+      "terrain_chunk_8_2.bin.gz"
+    ],
+    "8,3": [
+      "terrain_chunk_8_3.bin.gz"
+    ],
+    "8,4": [
+      "terrain_chunk_8_4.bin.gz"
+    ],
+    "8,5": [
+      "terrain_chunk_8_5.bin.gz"
+    ],
+    "8,6": [
+      "terrain_chunk_8_6.bin.gz"
+    ],
+    "8,7": [
+      "terrain_chunk_8_7.bin.gz"
+    ],
+    "8,8": [
+      "terrain_chunk_8_8.bin.gz"
+    ],
+    "8,9": [
+      "terrain_chunk_8_9.bin.gz"
+    ],
+    "8,10": [
+      "terrain_chunk_8_10.bin.gz"
+    ],
+    "8,11": [
+      "terrain_chunk_8_11.bin.gz"
+    ],
+    "8,12": [
+      "terrain_chunk_8_12.bin.gz"
+    ],
+    "8,13": [
+      "terrain_chunk_8_13.bin.gz"
+    ],
+    "8,14": [
+      "terrain_chunk_8_14.bin.gz"
+    ],
+    "8,15": [
+      "terrain_chunk_8_15.bin.gz"
+    ],
+    "9,0": [
+      "terrain_chunk_9_0.bin.gz"
+    ],
+    "9,1": [
+      "terrain_chunk_9_1.bin.gz"
+    ],
+    "9,2": [
+      "terrain_chunk_9_2.bin.gz"
+    ],
+    "9,3": [
+      "terrain_chunk_9_3.bin.gz"
+    ],
+    "9,4": [
+      "terrain_chunk_9_4.bin.gz"
+    ],
+    "9,5": [
+      "terrain_chunk_9_5.bin.gz"
+    ],
+    "9,6": [
+      "terrain_chunk_9_6.bin.gz"
+    ],
+    "9,7": [
+      "terrain_chunk_9_7.bin.gz"
+    ],
+    "9,8": [
+      "terrain_chunk_9_8.bin.gz"
+    ],
+    "9,9": [
+      "terrain_chunk_9_9.bin.gz"
+    ],
+    "9,10": [
+      "terrain_chunk_9_10.bin.gz"
+    ],
+    "9,11": [
+      "terrain_chunk_9_11.bin.gz"
+    ],
+    "9,12": [
+      "terrain_chunk_9_12.bin.gz"
+    ],
+    "9,13": [
+      "terrain_chunk_9_13.bin.gz"
+    ],
+    "9,14": [
+      "terrain_chunk_9_14.bin.gz"
+    ],
+    "9,15": [
+      "terrain_chunk_9_15.bin.gz"
+    ],
+    "10,0": [
+      "terrain_chunk_10_0.bin.gz"
+    ],
+    "10,1": [
+      "terrain_chunk_10_1.bin.gz"
+    ],
+    "10,2": [
+      "terrain_chunk_10_2.bin.gz"
+    ],
+    "10,3": [
+      "terrain_chunk_10_3.bin.gz"
+    ],
+    "10,4": [
+      "terrain_chunk_10_4.bin.gz"
+    ],
+    "10,5": [
+      "terrain_chunk_10_5.bin.gz"
+    ],
+    "10,6": [
+      "terrain_chunk_10_6.bin.gz"
+    ],
+    "10,7": [
+      "terrain_chunk_10_7.bin.gz"
+    ],
+    "10,8": [
+      "terrain_chunk_10_8.bin.gz"
+    ],
+    "10,9": [
+      "terrain_chunk_10_9.bin.gz"
+    ],
+    "10,10": [
+      "terrain_chunk_10_10.bin.gz"
+    ],
+    "10,11": [
+      "terrain_chunk_10_11.bin.gz"
+    ],
+    "10,12": [
+      "terrain_chunk_10_12.bin.gz"
+    ],
+    "10,13": [
+      "terrain_chunk_10_13.bin.gz"
+    ],
+    "10,14": [
+      "terrain_chunk_10_14.bin.gz"
+    ],
+    "10,15": [
+      "terrain_chunk_10_15.bin.gz"
+    ],
+    "11,0": [
+      "terrain_chunk_11_0.bin.gz"
+    ],
+    "11,1": [
+      "terrain_chunk_11_1.bin.gz"
+    ],
+    "11,2": [
+      "terrain_chunk_11_2.bin.gz"
+    ],
+    "11,3": [
+      "terrain_chunk_11_3.bin.gz"
+    ],
+    "11,4": [
+      "terrain_chunk_11_4.bin.gz"
+    ],
+    "11,5": [
+      "terrain_chunk_11_5.bin.gz"
+    ],
+    "11,6": [
+      "terrain_chunk_11_6.bin.gz"
+    ],
+    "11,7": [
+      "terrain_chunk_11_7.bin.gz"
+    ],
+    "11,8": [
+      "terrain_chunk_11_8.bin.gz"
+    ],
+    "11,9": [
+      "terrain_chunk_11_9.bin.gz"
+    ],
+    "11,10": [
+      "terrain_chunk_11_10.bin.gz"
+    ],
+    "11,11": [
+      "terrain_chunk_11_11.bin.gz"
+    ],
+    "11,12": [
+      "terrain_chunk_11_12.bin.gz"
+    ],
+    "11,13": [
+      "terrain_chunk_11_13.bin.gz"
+    ],
+    "11,14": [
+      "terrain_chunk_11_14.bin.gz"
+    ],
+    "11,15": [
+      "terrain_chunk_11_15.bin.gz"
+    ],
+    "12,0": [
+      "terrain_chunk_12_0.bin.gz"
+    ],
+    "12,1": [
+      "terrain_chunk_12_1.bin.gz"
+    ],
+    "12,2": [
+      "terrain_chunk_12_2.bin.gz"
+    ],
+    "12,3": [
+      "terrain_chunk_12_3.bin.gz"
+    ],
+    "12,4": [
+      "terrain_chunk_12_4.bin.gz"
+    ],
+    "12,5": [
+      "terrain_chunk_12_5.bin.gz"
+    ],
+    "12,6": [
+      "terrain_chunk_12_6.bin.gz"
+    ],
+    "12,7": [
+      "terrain_chunk_12_7.bin.gz"
+    ],
+    "12,8": [
+      "terrain_chunk_12_8.bin.gz"
+    ],
+    "12,9": [
+      "terrain_chunk_12_9.bin.gz"
+    ],
+    "12,10": [
+      "terrain_chunk_12_10.bin.gz"
+    ],
+    "12,11": [
+      "terrain_chunk_12_11.bin.gz"
+    ],
+    "12,12": [
+      "terrain_chunk_12_12.bin.gz"
+    ],
+    "12,13": [
+      "terrain_chunk_12_13.bin.gz"
+    ],
+    "12,14": [
+      "terrain_chunk_12_14.bin.gz"
+    ],
+    "12,15": [
+      "terrain_chunk_12_15.bin.gz"
+    ],
+    "13,0": [
+      "terrain_chunk_13_0.bin.gz"
+    ],
+    "13,1": [
+      "terrain_chunk_13_1.bin.gz"
+    ],
+    "13,2": [
+      "terrain_chunk_13_2.bin.gz"
+    ],
+    "13,3": [
+      "terrain_chunk_13_3.bin.gz"
+    ],
+    "13,4": [
+      "terrain_chunk_13_4.bin.gz"
+    ],
+    "13,5": [
+      "terrain_chunk_13_5.bin.gz"
+    ],
+    "13,6": [
+      "terrain_chunk_13_6.bin.gz"
+    ],
+    "13,7": [
+      "terrain_chunk_13_7.bin.gz"
+    ],
+    "13,8": [
+      "terrain_chunk_13_8.bin.gz"
+    ],
+    "13,9": [
+      "terrain_chunk_13_9.bin.gz"
+    ],
+    "13,10": [
+      "terrain_chunk_13_10.bin.gz"
+    ],
+    "13,11": [
+      "terrain_chunk_13_11.bin.gz"
+    ],
+    "13,12": [
+      "terrain_chunk_13_12.bin.gz"
+    ],
+    "13,13": [
+      "terrain_chunk_13_13.bin.gz"
+    ],
+    "13,14": [
+      "terrain_chunk_13_14.bin.gz"
+    ],
+    "13,15": [
+      "terrain_chunk_13_15.bin.gz"
+    ],
+    "14,0": [
+      "terrain_chunk_14_0.bin.gz"
+    ],
+    "14,1": [
+      "terrain_chunk_14_1.bin.gz"
+    ],
+    "14,2": [
+      "terrain_chunk_14_2.bin.gz"
+    ],
+    "14,3": [
+      "terrain_chunk_14_3.bin.gz"
+    ],
+    "14,4": [
+      "terrain_chunk_14_4.bin.gz"
+    ],
+    "14,5": [
+      "terrain_chunk_14_5.bin.gz"
+    ],
+    "14,6": [
+      "terrain_chunk_14_6.bin.gz"
+    ],
+    "14,7": [
+      "terrain_chunk_14_7.bin.gz"
+    ],
+    "14,8": [
+      "terrain_chunk_14_8.bin.gz"
+    ],
+    "14,9": [
+      "terrain_chunk_14_9.bin.gz"
+    ],
+    "14,10": [
+      "terrain_chunk_14_10.bin.gz"
+    ],
+    "14,11": [
+      "terrain_chunk_14_11.bin.gz"
+    ],
+    "14,12": [
+      "terrain_chunk_14_12.bin.gz"
+    ],
+    "14,13": [
+      "terrain_chunk_14_13.bin.gz"
+    ],
+    "14,14": [
+      "terrain_chunk_14_14.bin.gz"
+    ],
+    "14,15": [
+      "terrain_chunk_14_15.bin.gz"
+    ],
+    "15,0": [
+      "terrain_chunk_15_0.bin.gz"
+    ],
+    "15,1": [
+      "terrain_chunk_15_1.bin.gz"
+    ],
+    "15,2": [
+      "terrain_chunk_15_2.bin.gz"
+    ],
+    "15,3": [
+      "terrain_chunk_15_3.bin.gz"
+    ],
+    "15,4": [
+      "terrain_chunk_15_4.bin.gz"
+    ],
+    "15,5": [
+      "terrain_chunk_15_5.bin.gz"
+    ],
+    "15,6": [
+      "terrain_chunk_15_6.bin.gz"
+    ],
+    "15,7": [
+      "terrain_chunk_15_7.bin.gz"
+    ],
+    "15,8": [
+      "terrain_chunk_15_8.bin.gz"
+    ],
+    "15,9": [
+      "terrain_chunk_15_9.bin.gz"
+    ],
+    "15,10": [
+      "terrain_chunk_15_10.bin.gz"
+    ],
+    "15,11": [
+      "terrain_chunk_15_11.bin.gz"
+    ],
+    "15,12": [
+      "terrain_chunk_15_12.bin.gz"
+    ],
+    "15,13": [
+      "terrain_chunk_15_13.bin.gz"
+    ],
+    "15,14": [
+      "terrain_chunk_15_14.bin.gz"
+    ],
+    "15,15": [
+      "terrain_chunk_15_15.bin.gz"
+    ]
+  },
+  "recordBytes": 10,
+  "palette": {
+    "0": {
+      "name": "minecraft:air",
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "transparent": true
+    },
+    "1": {
+      "name": "minecraft:bedrock",
+      "rgb": [
+        82,
+        88,
+        94
+      ],
+      "transparent": false
+    },
+    "2": {
+      "name": "minecraft:deepslate",
+      "rgb": [
+        82,
+        88,
+        94
+      ],
+      "transparent": false
+    },
+    "3": {
+      "name": "minecraft:deepslate_redstone_ore",
+      "rgb": [
+        82,
+        88,
+        94
+      ],
+      "transparent": false
+    },
+    "4": {
+      "name": "minecraft:gravel",
+      "rgb": [
+        133,
+        139,
+        131
+      ],
+      "transparent": false
+    },
+    "5": {
+      "name": "minecraft:deepslate_lapis_ore",
+      "rgb": [
+        82,
+        88,
+        94
+      ],
+      "transparent": false
+    },
+    "6": {
+      "name": "minecraft:deepslate_diamond_ore",
+      "rgb": [
+        82,
+        88,
+        94
+      ],
+      "transparent": false
+    },
+    "7": {
+      "name": "minecraft:tuff",
+      "rgb": [
+        133,
+        139,
+        131
+      ],
+      "transparent": false
+    },
+    "8": {
+      "name": "minecraft:deepslate_iron_ore",
+      "rgb": [
+        82,
+        88,
+        94
+      ],
+      "transparent": false
+    },
+    "9": {
+      "name": "minecraft:water",
+      "rgb": [
+        49,
+        132,
+        168
+      ],
+      "transparent": true
+    },
+    "10": {
+      "name": "minecraft:dirt",
+      "rgb": [
+        138,
+        107,
+        75
+      ],
+      "transparent": false
+    },
+    "11": {
+      "name": "minecraft:stone",
+      "rgb": [
+        149,
+        154,
+        148
+      ],
+      "transparent": false
+    },
+    "12": {
+      "name": "minecraft:deepslate_copper_ore",
+      "rgb": [
+        82,
+        88,
+        94
+      ],
+      "transparent": false
+    },
+    "13": {
+      "name": "minecraft:deepslate_gold_ore",
+      "rgb": [
+        82,
+        88,
+        94
+      ],
+      "transparent": false
+    },
+    "14": {
+      "name": "minecraft:iron_ore",
+      "rgb": [
+        150,
+        137,
+        121
+      ],
+      "transparent": false
+    },
+    "15": {
+      "name": "minecraft:redstone_ore",
+      "rgb": [
+        149,
+        154,
+        148
+      ],
+      "transparent": false
+    },
+    "16": {
+      "name": "minecraft:copper_ore",
+      "rgb": [
+        150,
+        137,
+        121
+      ],
+      "transparent": false
+    },
+    "17": {
+      "name": "minecraft:gold_ore",
+      "rgb": [
+        222,
+        175,
+        72
+      ],
+      "transparent": false
+    },
+    "18": {
+      "name": "minecraft:glow_lichen",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "19": {
+      "name": "minecraft:lapis_ore",
+      "rgb": [
+        149,
+        154,
+        148
+      ],
+      "transparent": false
+    },
+    "20": {
+      "name": "minecraft:andesite",
+      "rgb": [
+        133,
+        139,
+        131
+      ],
+      "transparent": false
+    },
+    "21": {
+      "name": "minecraft:coal_ore",
+      "rgb": [
+        149,
+        154,
+        148
+      ],
+      "transparent": false
+    },
+    "22": {
+      "name": "minecraft:diorite",
+      "rgb": [
+        186,
+        190,
+        182
+      ],
+      "transparent": false
+    },
+    "23": {
+      "name": "minecraft:granite",
+      "rgb": [
+        164,
+        114,
+        93
+      ],
+      "transparent": false
+    },
+    "24": {
+      "name": "minecraft:sand",
+      "rgb": [
+        217,
+        201,
+        149
+      ],
+      "transparent": false
+    },
+    "25": {
+      "name": "minecraft:tall_seagrass",
+      "rgb": [
+        103,
+        149,
+        73
+      ],
+      "transparent": true
+    },
+    "26": {
+      "name": "minecraft:seagrass",
+      "rgb": [
+        103,
+        149,
+        73
+      ],
+      "transparent": true
+    },
+    "27": {
+      "name": "minecraft:lava",
+      "rgb": [
+        244,
+        103,
+        47
+      ],
+      "transparent": false
+    },
+    "28": {
+      "name": "minecraft:sandstone",
+      "rgb": [
+        205,
+        186,
+        137
+      ],
+      "transparent": false
+    },
+    "29": {
+      "name": "minecraft:fire_coral_wall_fan",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "30": {
+      "name": "minecraft:tube_coral_block",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "31": {
+      "name": "minecraft:brain_coral_wall_fan",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "32": {
+      "name": "minecraft:horn_coral",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "33": {
+      "name": "minecraft:tube_coral",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "34": {
+      "name": "minecraft:magma_block",
+      "rgb": [
+        244,
+        103,
+        47
+      ],
+      "transparent": false
+    },
+    "35": {
+      "name": "minecraft:bubble_column",
+      "rgb": [
+        49,
+        132,
+        168
+      ],
+      "transparent": true
+    },
+    "36": {
+      "name": "minecraft:horn_coral_block",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "37": {
+      "name": "minecraft:bubble_coral_wall_fan",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "38": {
+      "name": "minecraft:fire_coral_block",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "39": {
+      "name": "minecraft:tube_coral_wall_fan",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "40": {
+      "name": "minecraft:sea_pickle",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "41": {
+      "name": "minecraft:horn_coral_wall_fan",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "42": {
+      "name": "minecraft:brain_coral_block",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "43": {
+      "name": "minecraft:bubble_coral",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "44": {
+      "name": "minecraft:brain_coral",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "45": {
+      "name": "minecraft:brain_coral_fan",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "46": {
+      "name": "minecraft:fire_coral",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "47": {
+      "name": "minecraft:bubble_coral_fan",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "48": {
+      "name": "minecraft:fire_coral_fan",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "49": {
+      "name": "minecraft:tube_coral_fan",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "50": {
+      "name": "minecraft:bubble_coral_block",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "51": {
+      "name": "minecraft:horn_coral_fan",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "52": {
+      "name": "minecraft:cobblestone",
+      "rgb": [
+        149,
+        154,
+        148
+      ],
+      "transparent": false
+    },
+    "53": {
+      "name": "minecraft:diamond_ore",
+      "rgb": [
+        149,
+        154,
+        148
+      ],
+      "transparent": false
+    },
+    "54": {
+      "name": "minecraft:rail",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "55": {
+      "name": "minecraft:oak_fence",
+      "rgb": [
+        135,
+        105,
+        71
+      ],
+      "transparent": false
+    },
+    "56": {
+      "name": "minecraft:cobweb",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "57": {
+      "name": "minecraft:oak_planks",
+      "rgb": [
+        135,
+        105,
+        71
+      ],
+      "transparent": false
+    },
+    "58": {
+      "name": "minecraft:sulfur",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "59": {
+      "name": "minecraft:cinnabar",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "60": {
+      "name": "minecraft:wall_torch",
+      "rgb": [
+        222,
+        175,
+        72
+      ],
+      "transparent": false
+    },
+    "61": {
+      "name": "minecraft:potent_sulfur",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "62": {
+      "name": "minecraft:sulfur_spike",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "63": {
+      "name": "minecraft:smooth_basalt",
+      "rgb": [
+        82,
+        88,
+        94
+      ],
+      "transparent": false
+    },
+    "64": {
+      "name": "minecraft:calcite",
+      "rgb": [
+        223,
+        234,
+        225
+      ],
+      "transparent": false
+    },
+    "65": {
+      "name": "minecraft:budding_amethyst",
+      "rgb": [
+        145,
+        115,
+        180
+      ],
+      "transparent": false
+    },
+    "66": {
+      "name": "minecraft:amethyst_block",
+      "rgb": [
+        145,
+        115,
+        180
+      ],
+      "transparent": false
+    },
+    "67": {
+      "name": "minecraft:amethyst_cluster",
+      "rgb": [
+        145,
+        115,
+        180
+      ],
+      "transparent": false
+    },
+    "68": {
+      "name": "minecraft:sugar_cane",
+      "rgb": [
+        103,
+        149,
+        73
+      ],
+      "transparent": true
+    },
+    "69": {
+      "name": "minecraft:dead_bush",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "70": {
+      "name": "minecraft:cactus",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "71": {
+      "name": "minecraft:cactus_flower",
+      "rgb": [
+        103,
+        149,
+        73
+      ],
+      "transparent": true
+    },
+    "72": {
+      "name": "minecraft:short_dry_grass",
+      "rgb": [
+        103,
+        149,
+        73
+      ],
+      "transparent": true
+    },
+    "73": {
+      "name": "minecraft:tall_dry_grass",
+      "rgb": [
+        103,
+        149,
+        73
+      ],
+      "transparent": true
+    },
+    "74": {
+      "name": "minecraft:mossy_cobblestone",
+      "rgb": [
+        149,
+        154,
+        148
+      ],
+      "transparent": false
+    },
+    "75": {
+      "name": "minecraft:spawner",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "76": {
+      "name": "minecraft:chest",
+      "rgb": [
+        135,
+        105,
+        71
+      ],
+      "transparent": false
+    },
+    "77": {
+      "name": "minecraft:tuff_bricks",
+      "rgb": [
+        133,
+        139,
+        131
+      ],
+      "transparent": false
+    },
+    "78": {
+      "name": "minecraft:waxed_copper_block",
+      "rgb": [
+        150,
+        137,
+        121
+      ],
+      "transparent": false
+    },
+    "79": {
+      "name": "minecraft:chiseled_tuff_bricks",
+      "rgb": [
+        133,
+        139,
+        131
+      ],
+      "transparent": false
+    },
+    "80": {
+      "name": "minecraft:waxed_oxidized_copper",
+      "rgb": [
+        150,
+        137,
+        121
+      ],
+      "transparent": false
+    },
+    "81": {
+      "name": "minecraft:waxed_cut_copper_slab",
+      "rgb": [
+        150,
+        137,
+        121
+      ],
+      "transparent": false
+    },
+    "82": {
+      "name": "minecraft:waxed_cut_copper",
+      "rgb": [
+        150,
+        137,
+        121
+      ],
+      "transparent": false
+    },
+    "83": {
+      "name": "minecraft:waxed_oxidized_cut_copper_stairs",
+      "rgb": [
+        135,
+        105,
+        71
+      ],
+      "transparent": false
+    },
+    "84": {
+      "name": "minecraft:waxed_oxidized_copper_bulb",
+      "rgb": [
+        150,
+        137,
+        121
+      ],
+      "transparent": false
+    },
+    "85": {
+      "name": "minecraft:waxed_copper_bulb",
+      "rgb": [
+        150,
+        137,
+        121
+      ],
+      "transparent": false
+    },
+    "86": {
+      "name": "minecraft:vault",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "87": {
+      "name": "minecraft:waxed_exposed_copper_bulb",
+      "rgb": [
+        150,
+        137,
+        121
+      ],
+      "transparent": false
+    },
+    "88": {
+      "name": "minecraft:polished_tuff",
+      "rgb": [
+        133,
+        139,
+        131
+      ],
+      "transparent": false
+    },
+    "89": {
+      "name": "minecraft:waxed_chiseled_copper",
+      "rgb": [
+        150,
+        137,
+        121
+      ],
+      "transparent": false
+    },
+    "90": {
+      "name": "minecraft:waxed_copper_grate",
+      "rgb": [
+        150,
+        137,
+        121
+      ],
+      "transparent": false
+    },
+    "91": {
+      "name": "minecraft:trial_spawner",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "92": {
+      "name": "minecraft:waxed_weathered_copper_bulb",
+      "rgb": [
+        150,
+        137,
+        121
+      ],
+      "transparent": false
+    },
+    "93": {
+      "name": "minecraft:waxed_oxidized_cut_copper",
+      "rgb": [
+        150,
+        137,
+        121
+      ],
+      "transparent": false
+    },
+    "94": {
+      "name": "minecraft:stone_bricks",
+      "rgb": [
+        149,
+        154,
+        148
+      ],
+      "transparent": false
+    },
+    "95": {
+      "name": "minecraft:chiseled_tuff",
+      "rgb": [
+        133,
+        139,
+        131
+      ],
+      "transparent": false
+    },
+    "96": {
+      "name": "minecraft:waxed_oxidized_copper_grate",
+      "rgb": [
+        150,
+        137,
+        121
+      ],
+      "transparent": false
+    },
+    "97": {
+      "name": "minecraft:cobbled_deepslate",
+      "rgb": [
+        82,
+        88,
+        94
+      ],
+      "transparent": false
+    },
+    "98": {
+      "name": "minecraft:barrel",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "99": {
+      "name": "minecraft:hopper",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "100": {
+      "name": "minecraft:waxed_cut_copper_stairs",
+      "rgb": [
+        135,
+        105,
+        71
+      ],
+      "transparent": false
+    },
+    "101": {
+      "name": "minecraft:bone_block",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "102": {
+      "name": "minecraft:waxed_oxidized_cut_copper_slab",
+      "rgb": [
+        150,
+        137,
+        121
+      ],
+      "transparent": false
+    },
+    "103": {
+      "name": "minecraft:decorated_pot",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "104": {
+      "name": "minecraft:deepslate_coal_ore",
+      "rgb": [
+        82,
+        88,
+        94
+      ],
+      "transparent": false
+    },
+    "105": {
+      "name": "minecraft:mud",
+      "rgb": [
+        138,
+        107,
+        75
+      ],
+      "transparent": false
+    },
+    "106": {
+      "name": "minecraft:muddy_mangrove_roots",
+      "rgb": [
+        138,
+        107,
+        75
+      ],
+      "transparent": false
+    },
+    "107": {
+      "name": "minecraft:mangrove_roots",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "108": {
+      "name": "minecraft:lily_pad",
+      "rgb": [
+        103,
+        149,
+        73
+      ],
+      "transparent": true
+    },
+    "109": {
+      "name": "minecraft:vine",
+      "rgb": [
+        103,
+        149,
+        73
+      ],
+      "transparent": true
+    },
+    "110": {
+      "name": "minecraft:mangrove_propagule",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "111": {
+      "name": "minecraft:mangrove_leaves",
+      "rgb": [
+        69,
+        128,
+        78
+      ],
+      "transparent": true
+    },
+    "112": {
+      "name": "minecraft:mangrove_log",
+      "rgb": [
+        135,
+        105,
+        71
+      ],
+      "transparent": false
+    },
+    "113": {
+      "name": "minecraft:red_candle",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "114": {
+      "name": "minecraft:red_glazed_terracotta",
+      "rgb": [
+        164,
+        114,
+        93
+      ],
+      "transparent": false
+    },
+    "115": {
+      "name": "minecraft:polished_tuff_slab",
+      "rgb": [
+        133,
+        139,
+        131
+      ],
+      "transparent": false
+    },
+    "116": {
+      "name": "minecraft:oxidized_cut_copper",
+      "rgb": [
+        150,
+        137,
+        121
+      ],
+      "transparent": false
+    },
+    "117": {
+      "name": "minecraft:dispenser",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "118": {
+      "name": "minecraft:iron_chain",
+      "rgb": [
+        150,
+        137,
+        121
+      ],
+      "transparent": false
+    },
+    "119": {
+      "name": "minecraft:oak_button",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "120": {
+      "name": "minecraft:small_amethyst_bud",
+      "rgb": [
+        145,
+        115,
+        180
+      ],
+      "transparent": false
+    },
+    "121": {
+      "name": "minecraft:potted_dead_bush",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "122": {
+      "name": "minecraft:waxed_oxidized_copper_door",
+      "rgb": [
+        150,
+        137,
+        121
+      ],
+      "transparent": false
+    },
+    "123": {
+      "name": "minecraft:candle",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "124": {
+      "name": "minecraft:flower_pot",
+      "rgb": [
+        103,
+        149,
+        73
+      ],
+      "transparent": true
+    },
+    "125": {
+      "name": "minecraft:ladder",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "126": {
+      "name": "minecraft:brown_bed",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "127": {
+      "name": "minecraft:purple_bed",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "128": {
+      "name": "minecraft:lime_bed",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "129": {
+      "name": "minecraft:medium_amethyst_bud",
+      "rgb": [
+        145,
+        115,
+        180
+      ],
+      "transparent": false
+    },
+    "130": {
+      "name": "minecraft:large_amethyst_bud",
+      "rgb": [
+        145,
+        115,
+        180
+      ],
+      "transparent": false
+    },
+    "131": {
+      "name": "minecraft:moss_carpet",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "132": {
+      "name": "minecraft:stone_button",
+      "rgb": [
+        149,
+        154,
+        148
+      ],
+      "transparent": false
+    },
+    "133": {
+      "name": "minecraft:raw_copper_block",
+      "rgb": [
+        150,
+        137,
+        121
+      ],
+      "transparent": false
+    },
+    "134": {
+      "name": "minecraft:pointed_dripstone",
+      "rgb": [
+        149,
+        154,
+        148
+      ],
+      "transparent": false
+    },
+    "135": {
+      "name": "minecraft:suspicious_sand",
+      "rgb": [
+        217,
+        201,
+        149
+      ],
+      "transparent": false
+    },
+    "136": {
+      "name": "minecraft:polished_granite",
+      "rgb": [
+        164,
+        114,
+        93
+      ],
+      "transparent": false
+    },
+    "137": {
+      "name": "minecraft:cut_sandstone",
+      "rgb": [
+        205,
+        186,
+        137
+      ],
+      "transparent": false
+    },
+    "138": {
+      "name": "minecraft:black_stained_glass",
+      "rgb": [
+        149,
+        197,
+        198
+      ],
+      "transparent": true
+    },
+    "139": {
+      "name": "minecraft:white_stained_glass",
+      "rgb": [
+        149,
+        197,
+        198
+      ],
+      "transparent": true
+    },
+    "140": {
+      "name": "minecraft:obsidian",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "141": {
+      "name": "minecraft:copper_block",
+      "rgb": [
+        150,
+        137,
+        121
+      ],
+      "transparent": false
+    },
+    "142": {
+      "name": "minecraft:waxed_oxidized_chiseled_copper",
+      "rgb": [
+        150,
+        137,
+        121
+      ],
+      "transparent": false
+    },
+    "143": {
+      "name": "minecraft:oak_log",
+      "rgb": [
+        135,
+        105,
+        71
+      ],
+      "transparent": false
+    },
+    "144": {
+      "name": "minecraft:oak_leaves",
+      "rgb": [
+        69,
+        128,
+        78
+      ],
+      "transparent": true
+    },
+    "145": {
+      "name": "minecraft:sandstone_stairs",
+      "rgb": [
+        205,
+        186,
+        137
+      ],
+      "transparent": false
+    },
+    "146": {
+      "name": "minecraft:chiseled_sandstone",
+      "rgb": [
+        205,
+        186,
+        137
+      ],
+      "transparent": false
+    },
+    "147": {
+      "name": "minecraft:raw_iron_block",
+      "rgb": [
+        150,
+        137,
+        121
+      ],
+      "transparent": false
+    },
+    "148": {
+      "name": "minecraft:clay",
+      "rgb": [
+        149,
+        165,
+        173
+      ],
+      "transparent": false
+    },
+    "149": {
+      "name": "minecraft:dark_oak_stairs",
+      "rgb": [
+        135,
+        105,
+        71
+      ],
+      "transparent": false
+    },
+    "150": {
+      "name": "minecraft:dark_oak_planks",
+      "rgb": [
+        135,
+        105,
+        71
+      ],
+      "transparent": false
+    },
+    "151": {
+      "name": "minecraft:jungle_planks",
+      "rgb": [
+        135,
+        105,
+        71
+      ],
+      "transparent": false
+    },
+    "152": {
+      "name": "minecraft:dark_oak_trapdoor",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "153": {
+      "name": "minecraft:jungle_stairs",
+      "rgb": [
+        135,
+        105,
+        71
+      ],
+      "transparent": false
+    },
+    "154": {
+      "name": "minecraft:dark_oak_log",
+      "rgb": [
+        135,
+        105,
+        71
+      ],
+      "transparent": false
+    },
+    "155": {
+      "name": "minecraft:jungle_fence",
+      "rgb": [
+        135,
+        105,
+        71
+      ],
+      "transparent": false
+    },
+    "156": {
+      "name": "minecraft:dark_oak_fence",
+      "rgb": [
+        135,
+        105,
+        71
+      ],
+      "transparent": false
+    },
+    "157": {
+      "name": "minecraft:kelp_plant",
+      "rgb": [
+        103,
+        149,
+        73
+      ],
+      "transparent": true
+    },
+    "158": {
+      "name": "minecraft:kelp",
+      "rgb": [
+        103,
+        149,
+        73
+      ],
+      "transparent": true
+    },
+    "159": {
+      "name": "minecraft:netherrack",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "160": {
+      "name": "minecraft:chiseled_stone_bricks",
+      "rgb": [
+        149,
+        154,
+        148
+      ],
+      "transparent": false
+    },
+    "161": {
+      "name": "minecraft:mossy_stone_bricks",
+      "rgb": [
+        149,
+        154,
+        148
+      ],
+      "transparent": false
+    },
+    "162": {
+      "name": "minecraft:stone_brick_stairs",
+      "rgb": [
+        135,
+        105,
+        71
+      ],
+      "transparent": false
+    },
+    "163": {
+      "name": "minecraft:gold_block",
+      "rgb": [
+        222,
+        175,
+        72
+      ],
+      "transparent": false
+    },
+    "164": {
+      "name": "minecraft:mossy_stone_brick_slab",
+      "rgb": [
+        149,
+        154,
+        148
+      ],
+      "transparent": false
+    },
+    "165": {
+      "name": "minecraft:iron_bars",
+      "rgb": [
+        150,
+        137,
+        121
+      ],
+      "transparent": false
+    },
+    "166": {
+      "name": "minecraft:mossy_stone_brick_stairs",
+      "rgb": [
+        135,
+        105,
+        71
+      ],
+      "transparent": false
+    },
+    "167": {
+      "name": "minecraft:grass_block",
+      "rgb": [
+        121,
+        159,
+        83
+      ],
+      "transparent": false
+    },
+    "168": {
+      "name": "minecraft:light_blue_terracotta",
+      "rgb": [
+        164,
+        114,
+        93
+      ],
+      "transparent": false
+    },
+    "169": {
+      "name": "minecraft:sea_lantern",
+      "rgb": [
+        222,
+        175,
+        72
+      ],
+      "transparent": false
+    },
+    "170": {
+      "name": "minecraft:polished_diorite",
+      "rgb": [
+        186,
+        190,
+        182
+      ],
+      "transparent": false
+    },
+    "171": {
+      "name": "minecraft:brown_mushroom",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "172": {
+      "name": "minecraft:leaf_litter",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "173": {
+      "name": "minecraft:short_grass",
+      "rgb": [
+        103,
+        149,
+        73
+      ],
+      "transparent": true
+    },
+    "174": {
+      "name": "minecraft:birch_leaves",
+      "rgb": [
+        105,
+        144,
+        71
+      ],
+      "transparent": true
+    },
+    "175": {
+      "name": "minecraft:bush",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "176": {
+      "name": "minecraft:birch_log",
+      "rgb": [
+        135,
+        105,
+        71
+      ],
+      "transparent": false
+    },
+    "177": {
+      "name": "minecraft:acacia_log",
+      "rgb": [
+        135,
+        105,
+        71
+      ],
+      "transparent": false
+    },
+    "178": {
+      "name": "minecraft:acacia_leaves",
+      "rgb": [
+        69,
+        128,
+        78
+      ],
+      "transparent": true
+    },
+    "179": {
+      "name": "minecraft:tall_grass",
+      "rgb": [
+        103,
+        149,
+        73
+      ],
+      "transparent": true
+    },
+    "180": {
+      "name": "minecraft:bee_nest",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "181": {
+      "name": "minecraft:firefly_bush",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "182": {
+      "name": "minecraft:poppy",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "183": {
+      "name": "minecraft:dandelion",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "184": {
+      "name": "minecraft:coarse_dirt",
+      "rgb": [
+        138,
+        107,
+        75
+      ],
+      "transparent": false
+    },
+    "185": {
+      "name": "minecraft:dirt_path",
+      "rgb": [
+        138,
+        107,
+        75
+      ],
+      "transparent": false
+    },
+    "186": {
+      "name": "minecraft:stripped_oak_log",
+      "rgb": [
+        135,
+        105,
+        71
+      ],
+      "transparent": false
+    },
+    "187": {
+      "name": "minecraft:glass_pane",
+      "rgb": [
+        149,
+        197,
+        198
+      ],
+      "transparent": true
+    },
+    "188": {
+      "name": "minecraft:oak_stairs",
+      "rgb": [
+        135,
+        105,
+        71
+      ],
+      "transparent": false
+    },
+    "189": {
+      "name": "minecraft:white_concrete",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "190": {
+      "name": "minecraft:cornflower",
+      "rgb": [
+        103,
+        149,
+        73
+      ],
+      "transparent": true
+    },
+    "191": {
+      "name": "minecraft:oxeye_daisy",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "192": {
+      "name": "minecraft:azure_bluet",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "193": {
+      "name": "minecraft:cobblestone_stairs",
+      "rgb": [
+        135,
+        105,
+        71
+      ],
+      "transparent": false
+    },
+    "194": {
+      "name": "minecraft:white_bed",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "195": {
+      "name": "minecraft:yellow_bed",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "196": {
+      "name": "minecraft:oak_door",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "197": {
+      "name": "minecraft:podzol",
+      "rgb": [
+        138,
+        107,
+        75
+      ],
+      "transparent": false
+    },
+    "198": {
+      "name": "minecraft:red_mushroom",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "199": {
+      "name": "minecraft:oak_trapdoor",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "200": {
+      "name": "minecraft:white_terracotta",
+      "rgb": [
+        164,
+        114,
+        93
+      ],
+      "transparent": false
+    },
+    "201": {
+      "name": "minecraft:stonecutter",
+      "rgb": [
+        149,
+        154,
+        148
+      ],
+      "transparent": false
+    },
+    "202": {
+      "name": "minecraft:terracotta",
+      "rgb": [
+        164,
+        114,
+        93
+      ],
+      "transparent": false
+    },
+    "203": {
+      "name": "minecraft:torch",
+      "rgb": [
+        222,
+        175,
+        72
+      ],
+      "transparent": false
+    },
+    "204": {
+      "name": "minecraft:stripped_oak_wood",
+      "rgb": [
+        135,
+        105,
+        71
+      ],
+      "transparent": false
+    },
+    "205": {
+      "name": "minecraft:yellow_carpet",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "206": {
+      "name": "minecraft:white_carpet",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "207": {
+      "name": "minecraft:cartography_table",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "208": {
+      "name": "minecraft:oak_pressure_plate",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "209": {
+      "name": "minecraft:oak_slab",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "210": {
+      "name": "minecraft:waxed_copper_door",
+      "rgb": [
+        150,
+        137,
+        121
+      ],
+      "transparent": false
+    },
+    "211": {
+      "name": "minecraft:tripwire_hook",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "212": {
+      "name": "minecraft:tripwire",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "213": {
+      "name": "minecraft:crafting_table",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "214": {
+      "name": "minecraft:blue_bed",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "215": {
+      "name": "minecraft:stone_slab",
+      "rgb": [
+        149,
+        154,
+        148
+      ],
+      "transparent": false
+    },
+    "216": {
+      "name": "minecraft:peony",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "217": {
+      "name": "minecraft:spruce_fence",
+      "rgb": [
+        135,
+        105,
+        71
+      ],
+      "transparent": false
+    },
+    "218": {
+      "name": "minecraft:spruce_planks",
+      "rgb": [
+        135,
+        105,
+        71
+      ],
+      "transparent": false
+    },
+    "219": {
+      "name": "minecraft:spruce_stairs",
+      "rgb": [
+        135,
+        105,
+        71
+      ],
+      "transparent": false
+    },
+    "220": {
+      "name": "minecraft:jungle_slab",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "221": {
+      "name": "minecraft:spruce_slab",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "222": {
+      "name": "minecraft:jungle_log",
+      "rgb": [
+        135,
+        105,
+        71
+      ],
+      "transparent": false
+    },
+    "223": {
+      "name": "minecraft:jungle_trapdoor",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "224": {
+      "name": "minecraft:cracked_stone_bricks",
+      "rgb": [
+        149,
+        154,
+        148
+      ],
+      "transparent": false
+    },
+    "225": {
+      "name": "minecraft:stone_brick_slab",
+      "rgb": [
+        149,
+        154,
+        148
+      ],
+      "transparent": false
+    },
+    "226": {
+      "name": "minecraft:crying_obsidian",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "227": {
+      "name": "minecraft:moss_block",
+      "rgb": [
+        121,
+        159,
+        83
+      ],
+      "transparent": false
+    },
+    "228": {
+      "name": "minecraft:waxed_oxidized_copper_trapdoor",
+      "rgb": [
+        150,
+        137,
+        121
+      ],
+      "transparent": false
+    },
+    "229": {
+      "name": "minecraft:black_bed",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "230": {
+      "name": "minecraft:polished_andesite",
+      "rgb": [
+        133,
+        139,
+        131
+      ],
+      "transparent": false
+    },
+    "231": {
+      "name": "minecraft:spruce_door",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "232": {
+      "name": "minecraft:spruce_log",
+      "rgb": [
+        135,
+        105,
+        71
+      ],
+      "transparent": false
+    },
+    "233": {
+      "name": "minecraft:spruce_trapdoor",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "234": {
+      "name": "minecraft:green_bed",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "235": {
+      "name": "minecraft:magenta_bed",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "236": {
+      "name": "minecraft:powder_snow",
+      "rgb": [
+        223,
+        234,
+        225
+      ],
+      "transparent": false
+    },
+    "237": {
+      "name": "minecraft:mossy_stone_brick_wall",
+      "rgb": [
+        149,
+        154,
+        148
+      ],
+      "transparent": false
+    },
+    "238": {
+      "name": "minecraft:lilac",
+      "rgb": [
+        146,
+        144,
+        126
+      ],
+      "transparent": false
+    },
+    "239": {
+      "name": "minecraft:fern",
+      "rgb": [
+        103,
+        149,
+        73
+      ],
+      "transparent": true
+    }
+  },
+  "yOffset": 64,
+  "lodCounts": {
+    "0": 9846428,
+    "1": 2860754,
+    "2": 692508,
+    "3": 154664,
+    "4": 29646,
+    "5": 4407,
+    "6": 613,
+    "7": 99,
+    "8": 16,
+    "9": 4,
+    "10": 1
+  },
+  "source": {
+    "backend": "anvil",
+    "world": "minecraft_world",
+    "dimension": "minecraft:overworld",
+    "heightRange": [
+      -64,
+      319
+    ],
+    "regions": [
+      {
+        "name": "r.0.0.mca",
+        "sha256": "7611ee0c5389743a4a3f3c57e8e3e7d0c2590a82e4337fa092228a9fb3179231"
+      },
+      {
+        "name": "r.0.1.mca",
+        "sha256": "b9822cbce4a25966360583979bec8e8e307de7dfaf81c30c3d99d5af0fcbc650"
+      },
+      {
+        "name": "r.1.0.mca",
+        "sha256": "4408b13754055ca40cc7ddba5a40b3cc5bf0ab6c56ee737b5bc415a6fb7c07bf"
+      },
+      {
+        "name": "r.1.1.mca",
+        "sha256": "df0c6d150aac232a1b8564c0afea442ba4559e6c4a6b8799f323d639c5f5777b"
+      }
+    ],
+    "chunkCount": 4096,
+    "chunkRange": [
+      0,
+      0,
+      63,
+      63
+    ]
+  }
+}

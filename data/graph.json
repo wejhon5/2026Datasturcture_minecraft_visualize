@@ -1,0 +1,217 @@
+{
+  "graph": {
+    "source": "minecraft_world_data_expanded.json",
+    "sha256": "31737b96dbe8396f532421d8bd769e85236f1d8bf5dd6d8d2e515b8892acbc13",
+    "edgeCount": 7706287,
+    "bounds": [
+      0,
+      0,
+      0,
+      1023,
+      240,
+      1023
+    ]
+  },
+  "nodes": {
+    "file": "nodes_pos.bin.gz",
+    "files": [
+      "nodes_pos.bin.gz",
+      "nodes_pos.bin.part001.gz"
+    ],
+    "count": 2233704,
+    "delta": true,
+    "order": "morton-xyz"
+  },
+  "patterns": [
+    {
+      "algorithm": "이진 힙 (f)",
+      "cost": 83964.0,
+      "description": "C++ 이진 힙 · f만 비교",
+      "elapsedMs": 2.468875,
+      "exam": 769,
+      "goalId": 415917,
+      "id": "exam-0769",
+      "name": "실험 769",
+      "startId": 834695,
+      "timingsMs": [
+        4.238625,
+        2.468875,
+        2.448375
+      ],
+      "file": "trace_exam-0769.bin.gz",
+      "files": [
+        "trace_exam-0769.bin.gz"
+      ],
+      "visited": 14001,
+      "closed": 13399,
+      "pathNodes": 337,
+      "start": [
+        538,
+        126,
+        907
+      ],
+      "goal": [
+        271,
+        137,
+        946
+      ],
+      "eventSteps": 27400,
+      "gMax": 84148,
+      "summaryCount": 6699
+    },
+    {
+      "algorithm": "이진 힙 (f)",
+      "cost": 225647.0,
+      "description": "C++ 이진 힙 · f만 비교",
+      "elapsedMs": 9.446084,
+      "exam": 130,
+      "goalId": 1329338,
+      "id": "exam-0130",
+      "name": "실험 130",
+      "startId": 32863,
+      "timingsMs": [
+        12.014667,
+        9.446084,
+        9.323667
+      ],
+      "file": "trace_exam-0130.bin.gz",
+      "files": [
+        "trace_exam-0130.bin.gz"
+      ],
+      "visited": 55151,
+      "closed": 52900,
+      "pathNodes": 969,
+      "start": [
+        23,
+        126,
+        658
+      ],
+      "goal": [
+        838,
+        126,
+        811
+      ],
+      "eventSteps": 108051,
+      "gMax": 225647,
+      "summaryCount": 20288
+    },
+    {
+      "algorithm": "이진 힙 (f)",
+      "cost": 162293.0,
+      "description": "C++ 이진 힙 · f만 비교",
+      "elapsedMs": 11.641625,
+      "exam": 780,
+      "goalId": 1723865,
+      "id": "exam-0780",
+      "name": "실험 780",
+      "startId": 911987,
+      "timingsMs": [
+        12.654375,
+        11.316584,
+        11.641625
+      ],
+      "file": "trace_exam-0780.bin.gz",
+      "files": [
+        "trace_exam-0780.bin.gz"
+      ],
+      "visited": 65988,
+      "closed": 64587,
+      "pathNodes": 699,
+      "start": [
+        586,
+        126,
+        309
+      ],
+      "goal": [
+        482,
+        126,
+        899
+      ],
+      "eventSteps": 130575,
+      "gMax": 162293,
+      "summaryCount": 22681
+    },
+    {
+      "algorithm": "이진 힙 (f)",
+      "cost": 197874.0,
+      "description": "C++ 이진 힙 · f만 비교",
+      "elapsedMs": 11.852333,
+      "goalId": 2150892,
+      "horizontalDistance": 433.0727421577119,
+      "id": "cave-cave",
+      "name": "지하 → 지하",
+      "startId": 2068649,
+      "timingsMs": [
+        14.177833,
+        11.852333,
+        11.175125
+      ],
+      "file": "trace_cave-cave.bin.gz",
+      "files": [
+        "trace_cave-cave.bin.gz"
+      ],
+      "visited": 55776,
+      "closed": 55378,
+      "pathNodes": 709,
+      "start": [
+        223,
+        15,
+        471
+      ],
+      "goal": [
+        627,
+        54,
+        627
+      ],
+      "eventSteps": 111154,
+      "gMax": 197874,
+      "summaryCount": 33604,
+      "caveFloor": [
+        {
+          "file": "cave_floor_0.bin.gz",
+          "count": 3948
+        },
+        {
+          "file": "cave_floor_1.bin.gz",
+          "count": 12341
+        }
+      ]
+    },
+    {
+      "algorithm": "이진 힙 (f)",
+      "cost": 357308.0,
+      "description": "C++ 이진 힙 · f만 비교",
+      "elapsedMs": 23.892166,
+      "goalId": 1531463,
+      "horizontalDistance": 1068.7024843238646,
+      "id": "cave-surface",
+      "name": "지하 → 지상",
+      "startId": 1698598,
+      "timingsMs": [
+        26.025709,
+        23.892166,
+        23.381583
+      ],
+      "file": "trace_cave-surface.bin.gz",
+      "files": [
+        "trace_cave-surface.bin.gz"
+      ],
+      "visited": 136014,
+      "closed": 130097,
+      "pathNodes": 1510,
+      "start": [
+        306,
+        125,
+        983
+      ],
+      "goal": [
+        959,
+        126,
+        137
+      ],
+      "eventSteps": 266111,
+      "gMax": 357308,
+      "summaryCount": 50073
+    }
+  ]
+}
